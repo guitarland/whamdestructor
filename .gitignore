@@ -1,0 +1,18 @@
+# Public-safe release repo (keep proprietary source & binaries local)
+/Source/
+/Assets/
+/Installer/
+/third_party/
+/build/
+/build-*/
+*.exe
+*.vst3
+*.lib
+*.exp
+*.pdb
+*.obj
+*.dat
+*.env
+private_rsa*.xml
+Docs/*.html
+Docs/*.py
