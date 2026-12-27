@@ -1,4 +1,4 @@
-# WHAMDESTRUCTOR (Beta — Local)
+# WHAMDESTRUCTOR
 
 **Nemesis DSP** — Pédale virtuelle de Pitch Shifting / Whammy ultime (**Standalone & VST3**, Windows & macOS).
 
