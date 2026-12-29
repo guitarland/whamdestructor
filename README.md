@@ -1,18 +1,21 @@
-# WHAMDESTRUCTOR
+# Whamdestructor v1.0 — Nemesis DSP
 
-**Nemesis DSP** — Pédale virtuelle de Pitch Shifting / Whammy ultime (**Standalone & VST3**, Windows & macOS).
+**Next-Generation Pitch Shifter, Harmony, Drop-Tune & 3D Expression Engine** for Electric Guitar & Bass (**Standalone, VST3 & AU** — Windows x64 & macOS Universal).
 
-> Concept : réunir **toutes** les fonctions d'une vraie pédale Whammy (Classique, Chords, Drop, Harmony) **plus** des modes exclusifs inédits (*Auto-Whammy LFO/Step, Dual Pitch, Glitch, Fuzz intégré, Shimmer, courbe d'expression personnalisée*) dans un châssis rouge réaliste dont **la pédale d'expression 3D bouge en temps réel à 60 FPS** avec n'importe quelle pédale physique MIDI.
+![Whamdestructor v1.0](Docs/screenshots/whamdestructor_full.png)
 
-## Structure du projet
-- `Source/DSP/` — Moteur Pitch/Formant ultra-faible latence + modes Destructor
-- `Source/UI/` — Châssis rouge Whammy + pédale d'expression 3D animée + sélecteur rotatif LED
-- `Source/MIDI/` — MIDI Learn (Expression CC, Bypass, Mode Select, Auto-Calibrate 0–127)
-- `Source/Licensing/` — Réutilisation du `LicenseManager` RSA de NEMESIS
-- `Assets/` — Textures métal brossé, pédale 3D, LEDs, logos
-- `Docs/DESIGN.md` — Cahier des charges complet, modes & roadmap
-- `Installer/` — Packaging futur Windows (`.exe`) & macOS (`.dmg`)
+## Key Features
+- **20 Pitch & Destructor Modes**:
+  - **10 CLASSIC Modes**: Detune Shallow/Deep, Harm Oct, Harm 4/5, Harm 3/4, Dual Destr, Auto LFO, +2 Oct, +1 Oct, -1 Oct, -2 Oct, Dive Bomb
+  - **10 PRO FX Modes**: Polyphonic Harmony, Formant Shift, Glitch Stutter, Shimmer Wash, Drop-Tune, and custom Destructor effects
+- **Interactive 3D Expression Pedal**: Real-time 60 FPS animated pedal with **Linear, Exponential, Logarithmic & S-Curve** response, plus **MIDI Learn (CC11)** & Auto-Calibrate
+- **Built-in Controls**: `MIX`, `FUZZ`, `DROP` (-12 to +12 st), `LFO HZ`, `SHIMMER`, `OUT dB`, **CAPO / DT** transposer, **TAP TEMPO** with editable BPM, and **POLY HD / CLASSIC** engine switch
+- **56 Editable Presets**: Searchable Preset Explorer, bottom hardware footswitch strip (`PRESET - / +` with 2-digit LED display), and full **MIDI Learn**
 
-## Statut
-- **Phase actuelle** : Conception & maquette (local uniquement, aucun push Git).
-- **Stack cible** : JUCE 8.0.4 + CMake + C++20 (réutilisation directe de la base NEMESIS).
+## Documentation
+- **[Whamdestructor v1.0 User Manual (EN) (PDF)](Docs/Whamdestructor_User_Manual_EN.pdf)**
+- **[Whamdestructor User Manual (MULTILANG) (PDF)](Docs/Whamdestructor_User_Manual_MULTILANG.pdf)**
+
+## Downloads
+- Check the **[Releases](https://github.com/guitarland/whamdestructor/releases)** page for Windows and macOS installers.
+- Official website: https://nam-nemesis.pages.dev/pedals
